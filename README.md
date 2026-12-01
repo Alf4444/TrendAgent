@@ -1,10 +1,13 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 28-11-2026 01:38
+**Opdateret:** 01-12-2026 08:47
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ⭐ | ⚠️ Robeco Circular Economy E | – | 50 | -1.9% | BEAR | -3.2% | – |
-| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 45 | -3.1% | BEAR | -10.0% | – |
-| ⭐ | iShares MSCI World Health | – | 59 | +16.2% | BULL | +18.4% | – |
-| 🔍 | C WorldWide Globale Aktie | 🚀 KØB | 41 | – | BULL | +0.2% | – |
-| 🔍 | ⚠️ Robeco Biodiversity Equit | ⚠️ SALG | 31 | – | BEAR | -4.9% | – |
+| ⭐ | ⚠️ Robeco Circular Economy E | – | 46 | +0.2% | BEAR | -1.3% | – |
+| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 47 | -0.9% | BEAR | -8.1% | – |
+| ⭐ | iShares MSCI World Health | – | 60 | +16.6% | BULL | +18.6% | – |
+| 🔍 | Lazard Emerging Markets E | 🚀 KØB | 46 | – | BULL | +1.1% | – |
+| 🔍 | Magna Eastern European Fu | 🚀 KØB | 38 | – | BULL | +0.0% | – |
+| 🔍 | PFA Indeks 25 | 🚀 KØB | 50 | – | BULL | +0.3% | – |
+| 🔍 | Threadneedle Pan European | 🚀 KØB | 49 | – | BULL | +2.2% | – |
+| 🔍 | iShares Core MSCI Japan U | 🚀 KØB | 54 | – | BULL | +1.5% | – |
