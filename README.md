@@ -1,11 +1,11 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 02-12-2026 15:35
+**Opdateret:** 03-12-2026 19:54
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ⭐ | ⚠️ Robeco Circular Economy E | 🚀 KØB | 50 | +2.2% | BULL | +0.6% | – |
-| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 51 | +3.8% | BEAR | -3.8% | – |
-| ⭐ | iShares MSCI World Health | – | 51 | +15.5% | BULL | +17.4% | – |
-| 🔍 | ⚠️ C WorldWide Asien | 🚀 KØB | 54 | – | BULL | +0.2% | – |
-| 🔍 | Magna Eastern European Fu | 🚀 KØB | 42 | – | BULL | +1.9% | – |
-| 🔍 | Xtrackers MSCI World EUR  | 🚀 KØB | 46 | – | BULL | +0.6% | – |
+| ⭐ | ⚠️ Robeco Circular Economy E | – | 48 | +2.4% | BULL | +0.8% | – |
+| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 47 | +4.0% | BEAR | -3.6% | – |
+| ⭐ | iShares MSCI World Health | – | 56 | +17.5% | BULL | +19.4% | – |
+| 🔍 | ⚠️ C WorldWide Asien | ⚠️ SALG | 50 | – | BEAR | -0.1% | – |
+| 🔍 | ⚠️ Kerne Invest Globale Akti | ⚠️ SALG | 31 | – | BEAR | -6.6% | – |
+| 🔍 | iShares Global Aerospace  | 🚀 KØB | 56 | – | BULL | +0.1% | – |
