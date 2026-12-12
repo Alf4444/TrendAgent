@@ -1,8 +1,9 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 11-12-2026 09:37
+**Opdateret:** 12-12-2026 09:53
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ⭐ | ⚠️ Robeco Circular Economy E | 🚀 KØB | 58 | +2.0% | BULL | +0.0% | – |
-| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 55 | +1.3% | BEAR | -6.2% | – |
-| ⭐ | iShares MSCI World Health | – | 62 | +17.6% | BULL | +18.6% | – |
+| ⭐ | ⚠️ Robeco Circular Economy E | – | 65 | +0.8% | BEAR | -1.2% | – |
+| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 66 | +2.5% | BEAR | -5.1% | – |
+| ⭐ | iShares MSCI World Health | – | 67 | +16.2% | BULL | +17.1% | – |
+| 🔍 | Qblue Global Equities Res | ⚠️ SALG | 59 | – | BEAR | -0.9% | – |
