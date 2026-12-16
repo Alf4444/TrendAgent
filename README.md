@@ -1,15 +1,14 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 15-12-2026 14:29
+**Opdateret:** 16-12-2026 09:10
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ⭐ | ⚠️ Robeco Circular Economy E | – | 49 | -0.6% | BEAR | -2.6% | – |
+| ⭐ | ⚠️ iShares MSCI World Health | ⚠️ SALG | 10 | -12.4% | BEAR | -11.8% | – |
+| ⭐ | ⚠️ Robeco Circular Economy E | – | 52 | +0.3% | BEAR | -1.7% | – |
 | ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 59 | +0.5% | BEAR | -7.0% | – |
-| ⭐ | iShares MSCI World Health | – | 63 | +15.3% | BULL | +16.1% | – |
-| 🔍 | ⚠️ BankInvest Højt Udbytte A | ⚠️ SALG | 25 | – | BEAR | -3.8% | – |
 | 🔍 | Lazard Emerging Markets E | ⚠️ SALG | 54 | – | BEAR | -0.6% | – |
 | 🔍 | Magna Eastern European Fu | ⚠️ SALG | 45 | – | BEAR | -0.5% | – |
-| 🔍 | ⚠️ SKAGEN Global | ⚠️ SALG | 26 | – | BEAR | -3.9% | – |
-| 🔍 | ⚠️ Sparinvest Value Aktier | ⚠️ SALG | 19 | – | BEAR | -6.9% | – |
-| 🔍 | ⚠️ UBS Globale Bæredygtige A | ⚠️ SALG | 23 | – | BEAR | -6.0% | – |
+| 🔍 | ⚠️ Maj Invest Guld, Sølv & M | 🚀 KØB | 82 | – | BULL | +6.2% | – |
+| 🔍 | ⚠️ iShares Core MSCI Japan I | ⚠️ SALG | 34 | – | BEAR | -7.3% | – |
+| 🔍 | ⚠️ iShares Global Aerospace  | ⚠️ SALG | 54 | – | BEAR | -5.1% | – |
 | 🔍 | ⚠️ iShares MSCI ACWI Global  | ⚠️ SALG | 32 | – | BEAR | -5.1% | – |
