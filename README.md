@@ -1,14 +1,15 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 16-12-2026 09:10
+**Opdateret:** 17-12-2026 00:36
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ⭐ | ⚠️ iShares MSCI World Health | ⚠️ SALG | 10 | -12.4% | BEAR | -11.8% | – |
-| ⭐ | ⚠️ Robeco Circular Economy E | – | 52 | +0.3% | BEAR | -1.7% | – |
-| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 59 | +0.5% | BEAR | -7.0% | – |
-| 🔍 | Lazard Emerging Markets E | ⚠️ SALG | 54 | – | BEAR | -0.6% | – |
-| 🔍 | Magna Eastern European Fu | ⚠️ SALG | 45 | – | BEAR | -0.5% | – |
-| 🔍 | ⚠️ Maj Invest Guld, Sølv & M | 🚀 KØB | 82 | – | BULL | +6.2% | – |
-| 🔍 | ⚠️ iShares Core MSCI Japan I | ⚠️ SALG | 34 | – | BEAR | -7.3% | – |
-| 🔍 | ⚠️ iShares Global Aerospace  | ⚠️ SALG | 54 | – | BEAR | -5.1% | – |
-| 🔍 | ⚠️ iShares MSCI ACWI Global  | ⚠️ SALG | 32 | – | BEAR | -5.1% | – |
+| ⭐ | ⚠️ Robeco Circular Economy E | – | 48 | -1.6% | BEAR | -3.6% | – |
+| ⭐ | ⚠️ Sydinvest Globale EM-akti | – | 50 | -1.5% | BEAR | -8.9% | – |
+| ⭐ | iShares MSCI World Health | – | 38 | +13.9% | BULL | +14.6% | – |
+| 🔍 | C WorldWide Globale Aktie | ⚠️ SALG | 42 | – | BEAR | -1.2% | – |
+| 🔍 | Kerne Invest Globale Akti | ⚠️ SALG | 39 | – | BEAR | -0.9% | – |
+| 🔍 | PFA Indeks 50 | ⚠️ SALG | 48 | – | BEAR | -0.2% | – |
+| 🔍 | PFA Indeks 75 | ⚠️ SALG | 45 | – | BEAR | -0.4% | – |
+| 🔍 | PFA Indeks Globale Aktier | ⚠️ SALG | 44 | – | BEAR | -0.8% | – |
+| 🔍 | PFA Indeks USA Aktier | ⚠️ SALG | 41 | – | BEAR | -0.3% | – |
+| 🔍 | iShares MSCI ACWI Global  | ⚠️ SALG | 43 | – | BEAR | -0.8% | – |
