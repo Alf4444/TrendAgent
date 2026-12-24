@@ -293,16 +293,16 @@
     "ticker": "IWDA.AS",
     "category": "Benchmark — MSCI World",
     "ter_pct": 0.2,
-    "nav": 131.18,
-    "nav_date": "2026-12-23",
+    "nav": 132.06,
+    "nav_date": "2026-12-24",
     "currency": "EUR",
-    "return_1w": 5.98,
-    "return_1m": 3.45,
-    "return_3m": 1.16,
-    "return_6m": 5.54,
-    "return_1y": 17.76,
-    "return_ytd": 17.62,
-    "volatility": 1.32,
-    "data_points": 675
+    "return_1w": 3.4,
+    "return_1m": 6.0,
+    "return_3m": 2.87,
+    "return_6m": 6.42,
+    "return_1y": 18.44,
+    "return_ytd": 18.41,
+    "volatility": 1.2,
+    "data_points": 676
   }
 ]
