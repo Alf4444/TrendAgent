@@ -1,5 +1,5 @@
 # 📈 TrendAgent Fokus
-**Opdateret:** 24-12-2026 23:08
+**Opdateret:** 25-12-2026 23:08
 
 | | Fond | Signal | RSI | Afkast % | Trend | MA % | Cross |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
